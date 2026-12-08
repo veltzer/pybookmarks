@@ -7,36 +7,36 @@ name = "pybookmarks"
 version = "0.0.2"
 requires-python = ">=3.14"
 authors = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 maintainers = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 description = "Book mark manager and sync between browsers"
 readme = "README.md"
 license = "MIT"
-keywords=[
-    "google-chrome",
-    "chrome",
-    "firefox",
-    "bookmarks",
-    "json",
-    "html",
+keywords = [
+	"google-chrome",
+	"chrome",
+	"firefox",
+	"bookmarks",
+	"json",
+	"html",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Environment :: Console",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.14",
-    "Topic :: Utilities",
-    "License :: OSI Approved :: MIT License",
+	"Development Status :: 4 - Beta",
+	"Environment :: Console",
+	"Operating System :: OS Independent",
+	"Programming Language :: Python",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.14",
+	"Topic :: Utilities",
+	"License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-    "pylogconf",
-    "pytconf",
+	"pylogconf",
+	"pytconf",
 ]
 
 [project.urls]
@@ -62,18 +62,18 @@ packages = ["src/pybookmarks"]
 
 [tool.hatch.build.targets.sdist]
 include = [
-    "src/pybookmarks/",
-    "README.md",
-    "LICENSE",
-    "pyproject.toml"
+	"src/pybookmarks/",
+	"README.md",
+	"LICENSE",
+	"pyproject.toml",
 ]
 exclude = [
-    ".gitignore",
-    ".github/",
-    "tests/",
-    "docs/",
-    "config/",
-    "*.md",
+	".gitignore",
+	".github/",
+	"tests/",
+	"docs/",
+	"config/",
+	"*.md",
 ]
 
 [tool.pyrefly]
@@ -83,8 +83,8 @@ exclude = [
 min-severity = "warn"
 python-version = "3.14"
 search-path = [
-    "src",
-    ".",
+	"src",
+	".",
 ]
 
 [tool.pyrefly.errors]
@@ -107,10 +107,10 @@ prerelease = "disallow"
 
 [dependency-groups]
 dev = [
-    "pylogconf",
-    "pyrefly",
-    "pytconf",
-    "pytest",
-    "ruff",
-    "sphinx",
+	"pylogconf",
+	"pyrefly",
+	"pytconf",
+	"pytest",
+	"ruff",
+	"sphinx",
 ]
