@@ -2,7 +2,6 @@
 Utilities
 """
 
-
 import json
 import os.path
 
